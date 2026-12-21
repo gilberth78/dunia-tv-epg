@@ -1,0 +1,36 @@
+# Salin folder ini ke repo GitHub baru bernama "dunia-tv-epg", lalu aktifkan GitHub Pages
+# (Settings > Pages > Deploy from branch: gh-pages). EPG akan diperbarui otomatis tiap 6 jam.
+name: Update EPG
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  # Situs sumber jadwal. Pastikan nama situs ada di folder "sites/" pada repo iptv-org/epg.
+  SITES: "mncvision.id"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - name: Grab guides
+        run: |
+          mkdir -p out
+          for s in $SITES; do
+            npm run grab --- --sites=$s --days=2 --output="out/guide-$s.xml" || true
+          done
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./out
