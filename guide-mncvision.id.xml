@@ -529,20 +529,20 @@
 <programme start="20261222113000 +0000" stop="20261222120000 +0000" channel="AlJazeera.qa@English"><title lang="id">Inside Story</title></programme>
 <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="AlJazeera.qa@English"><title lang="en">Witness: Nanny Nellie</title></programme>
 <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="AlJazeera.qa@English"><title lang="id">Witness: Nanny Nellie</title></programme>
-<programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour: The World Now</title></programme>
-<programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour: The World Now</title></programme>
+<programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour</title></programme>
+<programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour</title></programme>
 <programme start="20261222140000 +0000" stop="20261222143000 +0000" channel="AlJazeera.qa@English"><title lang="en">News (L)</title></programme>
 <programme start="20261222140000 +0000" stop="20261222143000 +0000" channel="AlJazeera.qa@English"><title lang="id">News (L)</title></programme>
 <programme start="20261222143000 +0000" stop="20261222150000 +0000" channel="AlJazeera.qa@English"><title lang="en">The Listening Post</title></programme>
 <programme start="20261222143000 +0000" stop="20261222150000 +0000" channel="AlJazeera.qa@English"><title lang="id">The Listening Post</title></programme>
-<programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour: The Wider Story</title></programme>
-<programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour: The Wider Story</title></programme>
+<programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour</title></programme>
+<programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour</title></programme>
 <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="AlJazeera.qa@English"><title lang="en">News (L)</title></programme>
 <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="AlJazeera.qa@English"><title lang="id">News (L)</title></programme>
 <programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="AlJazeera.qa@English"><title lang="en">The Bottom Line</title></programme>
 <programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="AlJazeera.qa@English"><title lang="id">The Bottom Line</title></programme>
-<programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="AlJazeera.qa@English"><title lang="en">News: Lives In Focus</title></programme>
-<programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="AlJazeera.qa@English"><title lang="id">News: Lives In Focus</title></programme>
+<programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="AlJazeera.qa@English"><title lang="en">News (L)</title></programme>
+<programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="AlJazeera.qa@English"><title lang="id">News (L)</title></programme>
 <programme start="20261222173000 +0000" stop="20261222180000 +0000" channel="AlJazeera.qa@English"><title lang="en">Inside Story</title></programme>
 <programme start="20261222173000 +0000" stop="20261222180000 +0000" channel="AlJazeera.qa@English"><title lang="id">Inside Story</title></programme>
 <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour</title></programme>
@@ -4323,10 +4323,10 @@
 <programme start="20261222030000 +0000" stop="20261222030200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222030200 +0000" stop="20261222031500 +0000" channel="DW.de@English"><title lang="en">DW News Focus</title></programme>
 <programme start="20261222030200 +0000" stop="20261222031500 +0000" channel="DW.de@English"><title lang="id">DW News Focus</title></programme>
-<programme start="20261222031500 +0000" stop="20261222033000 +0000" channel="DW.de@English"><title lang="en">Best Of DW-Online Content</title></programme>
-<programme start="20261222031500 +0000" stop="20261222033000 +0000" channel="DW.de@English"><title lang="id">Best Of DW-Online Content</title></programme>
-<programme start="20261222033000 +0000" stop="20261222040000 +0000" channel="DW.de@English"><title lang="en">Close Up: The Current Affairs</title></programme>
-<programme start="20261222033000 +0000" stop="20261222040000 +0000" channel="DW.de@English"><title lang="id">Close Up: The Current Affairs</title></programme>
+<programme start="20261222031500 +0000" stop="20261222033000 +0000" channel="DW.de@English"><title lang="en">Business</title></programme>
+<programme start="20261222031500 +0000" stop="20261222033000 +0000" channel="DW.de@English"><title lang="id">Business</title></programme>
+<programme start="20261222033000 +0000" stop="20261222040000 +0000" channel="DW.de@English"><title lang="en">Close Up: Pioneering Pizzeria</title></programme>
+<programme start="20261222033000 +0000" stop="20261222040000 +0000" channel="DW.de@English"><title lang="id">Close Up: Pioneering Pizzeria</title></programme>
 <programme start="20261222040000 +0000" stop="20261222040300 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261222040000 +0000" stop="20261222040300 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222040300 +0000" stop="20261222050000 +0000" channel="DW.de@English"><title lang="en">DocFilm</title></programme>
@@ -4341,30 +4341,30 @@
 <programme start="20261222060000 +0000" stop="20261222060200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222060200 +0000" stop="20261222061500 +0000" channel="DW.de@English"><title lang="en">DW News Focus</title></programme>
 <programme start="20261222060200 +0000" stop="20261222061500 +0000" channel="DW.de@English"><title lang="id">DW News Focus</title></programme>
-<programme start="20261222061500 +0000" stop="20261222063000 +0000" channel="DW.de@English"><title lang="en">Best Of DW-Online Content</title></programme>
-<programme start="20261222061500 +0000" stop="20261222063000 +0000" channel="DW.de@English"><title lang="id">Best Of DW-Online Content</title></programme>
-<programme start="20261222063000 +0000" stop="20261222070000 +0000" channel="DW.de@English"><title lang="en">Best Of DW Podcasts</title></programme>
-<programme start="20261222063000 +0000" stop="20261222070000 +0000" channel="DW.de@English"><title lang="id">Best Of DW Podcasts</title></programme>
+<programme start="20261222061500 +0000" stop="20261222063000 +0000" channel="DW.de@English"><title lang="en">Business</title></programme>
+<programme start="20261222061500 +0000" stop="20261222063000 +0000" channel="DW.de@English"><title lang="id">Business</title></programme>
+<programme start="20261222063000 +0000" stop="20261222070000 +0000" channel="DW.de@English"><title lang="en">Under The Baobab</title></programme>
+<programme start="20261222063000 +0000" stop="20261222070000 +0000" channel="DW.de@English"><title lang="id">Under The Baobab</title></programme>
 <programme start="20261222070000 +0000" stop="20261222070200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261222070000 +0000" stop="20261222070200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222070200 +0000" stop="20261222073000 +0000" channel="DW.de@English"><title lang="en">Focus On Europe: People</title></programme>
 <programme start="20261222070200 +0000" stop="20261222073000 +0000" channel="DW.de@English"><title lang="id">Focus On Europe: People</title></programme>
-<programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="DW.de@English"><title lang="en">Tomorrow Today: The Science</title></programme>
-<programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="DW.de@English"><title lang="id">Tomorrow Today: The Science</title></programme>
+<programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="DW.de@English"><title lang="en">Tough Call: Helsing Explained</title></programme>
+<programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="DW.de@English"><title lang="id">Tough Call: Helsing Explained</title></programme>
 <programme start="20261222080000 +0000" stop="20261222080200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261222080000 +0000" stop="20261222080200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
-<programme start="20261222080200 +0000" stop="20261222083000 +0000" channel="DW.de@English"><title lang="en">Global Us: What Connects Us All</title></programme>
-<programme start="20261222080200 +0000" stop="20261222083000 +0000" channel="DW.de@English"><title lang="id">Global Us: What Connects Us All</title></programme>
-<programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="DW.de@English"><title lang="en">Eco Africa: The Environment</title></programme>
-<programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="DW.de@English"><title lang="id">Eco Africa: The Environment</title></programme>
+<programme start="20261222080200 +0000" stop="20261222090000 +0000" channel="DW.de@English"><title lang="en">DocFilm</title></programme>
+<programme start="20261222080200 +0000" stop="20261222090000 +0000" channel="DW.de@English"><title lang="id">DocFilm</title></programme>
 <programme start="20261222090000 +0000" stop="20261222090200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261222090000 +0000" stop="20261222090200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222090200 +0000" stop="20261222091500 +0000" channel="DW.de@English"><title lang="en">DW News Focus</title></programme>
 <programme start="20261222090200 +0000" stop="20261222091500 +0000" channel="DW.de@English"><title lang="id">DW News Focus</title></programme>
+<programme start="20261222091500 +0000" stop="20261222094500 +0000" channel="DW.de@English"><title lang="en">Close Up: Pioneering Pizzeria</title></programme>
+<programme start="20261222091500 +0000" stop="20261222094500 +0000" channel="DW.de@English"><title lang="id">Close Up: Pioneering Pizzeria</title></programme>
 <programme start="20261222170000 +0000" stop="20261222171500 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261222170000 +0000" stop="20261222171500 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
-<programme start="20261222171500 +0000" stop="20261222173000 +0000" channel="DW.de@English"><title lang="en">Best Of DW-Online Content</title></programme>
-<programme start="20261222171500 +0000" stop="20261222173000 +0000" channel="DW.de@English"><title lang="id">Best Of DW-Online Content</title></programme>
+<programme start="20261222171500 +0000" stop="20261222173000 +0000" channel="DW.de@English"><title lang="en">History: Int&apos;l Criminal Court</title></programme>
+<programme start="20261222171500 +0000" stop="20261222173000 +0000" channel="DW.de@English"><title lang="id">History: Int&apos;l Criminal Court</title></programme>
 <programme start="20261222173000 +0000" stop="20261222180000 +0000" channel="DW.de@English"><title lang="en">REV: BYD&apos;s Europe Trap</title></programme>
 <programme start="20261222173000 +0000" stop="20261222180000 +0000" channel="DW.de@English"><title lang="id">REV: BYD&apos;s Europe Trap</title></programme>
 <programme start="20261222180000 +0000" stop="20261222183000 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
@@ -4375,10 +4375,10 @@
 <programme start="20261222190000 +0000" stop="20261222190200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222190200 +0000" stop="20261222191500 +0000" channel="DW.de@English"><title lang="en">DW News Focus</title></programme>
 <programme start="20261222190200 +0000" stop="20261222191500 +0000" channel="DW.de@English"><title lang="id">DW News Focus</title></programme>
-<programme start="20261222191500 +0000" stop="20261222193000 +0000" channel="DW.de@English"><title lang="en">Best Of DW-Online Content</title></programme>
-<programme start="20261222191500 +0000" stop="20261222193000 +0000" channel="DW.de@English"><title lang="id">Best Of DW-Online Content</title></programme>
-<programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="DW.de@English"><title lang="en">Tomorrow Today: The Science</title></programme>
-<programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="DW.de@English"><title lang="id">Tomorrow Today: The Science</title></programme>
+<programme start="20261222191500 +0000" stop="20261222193000 +0000" channel="DW.de@English"><title lang="en">History: Int&apos;l Criminal Court</title></programme>
+<programme start="20261222191500 +0000" stop="20261222193000 +0000" channel="DW.de@English"><title lang="id">History: Int&apos;l Criminal Court</title></programme>
+<programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="DW.de@English"><title lang="en">Tough Call: Helsing Explained</title></programme>
+<programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="DW.de@English"><title lang="id">Tough Call: Helsing Explained</title></programme>
 <programme start="20261222200000 +0000" stop="20261222203000 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261222200000 +0000" stop="20261222203000 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222203000 +0000" stop="20261222210000 +0000" channel="DW.de@English"><title lang="en">The Day: News In Review</title></programme>
@@ -4387,24 +4387,24 @@
 <programme start="20261222210000 +0000" stop="20261222210200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222210200 +0000" stop="20261222211500 +0000" channel="DW.de@English"><title lang="en">DW News Focus</title></programme>
 <programme start="20261222210200 +0000" stop="20261222211500 +0000" channel="DW.de@English"><title lang="id">DW News Focus</title></programme>
-<programme start="20261222211500 +0000" stop="20261222214500 +0000" channel="DW.de@English"><title lang="en">Close Up: The Current Affairs</title></programme>
-<programme start="20261222211500 +0000" stop="20261222214500 +0000" channel="DW.de@English"><title lang="id">Close Up: The Current Affairs</title></programme>
+<programme start="20261222211500 +0000" stop="20261222214500 +0000" channel="DW.de@English"><title lang="en">Close Up: Pioneering Pizzeria</title></programme>
+<programme start="20261222211500 +0000" stop="20261222214500 +0000" channel="DW.de@English"><title lang="id">Close Up: Pioneering Pizzeria</title></programme>
 <programme start="20261222214500 +0000" stop="20261222220000 +0000" channel="DW.de@English"><title lang="en">Shift: Beyond Likes</title></programme>
 <programme start="20261222214500 +0000" stop="20261222220000 +0000" channel="DW.de@English"><title lang="id">Shift: Beyond Likes</title></programme>
 <programme start="20261222220000 +0000" stop="20261222220200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261222220000 +0000" stop="20261222220200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222220200 +0000" stop="20261222223000 +0000" channel="DW.de@English"><title lang="en">The Day: News In Review</title></programme>
 <programme start="20261222220200 +0000" stop="20261222223000 +0000" channel="DW.de@English"><title lang="id">The Day: News In Review</title></programme>
-<programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="DW.de@English"><title lang="en">The 77 Percent: The Magazine</title></programme>
-<programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="DW.de@English"><title lang="id">The 77 Percent: The Magazine</title></programme>
+<programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="DW.de@English"><title lang="en">The 77 Percent: The African Way</title></programme>
+<programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="DW.de@English"><title lang="id">The 77 Percent: The African Way</title></programme>
 <programme start="20261222230000 +0000" stop="20261222230200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261222230000 +0000" stop="20261222230200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261222230200 +0000" stop="20261222231500 +0000" channel="DW.de@English"><title lang="en">DW News Focus</title></programme>
 <programme start="20261222230200 +0000" stop="20261222231500 +0000" channel="DW.de@English"><title lang="id">DW News Focus</title></programme>
-<programme start="20261222231500 +0000" stop="20261222233000 +0000" channel="DW.de@English"><title lang="en">Best Of DW-Online Content</title></programme>
-<programme start="20261222231500 +0000" stop="20261222233000 +0000" channel="DW.de@English"><title lang="id">Best Of DW-Online Content</title></programme>
-<programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="DW.de@English"><title lang="en">Global Us: What Connects Us All</title></programme>
-<programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="DW.de@English"><title lang="id">Global Us: What Connects Us All</title></programme>
+<programme start="20261222231500 +0000" stop="20261222233000 +0000" channel="DW.de@English"><title lang="en">History: Int&apos;l Criminal Court</title></programme>
+<programme start="20261222231500 +0000" stop="20261222233000 +0000" channel="DW.de@English"><title lang="id">History: Int&apos;l Criminal Court</title></programme>
+<programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="DW.de@English"><title lang="en">Global Us: A Glacier Expedition</title></programme>
+<programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="DW.de@English"><title lang="id">Global Us: A Glacier Expedition</title></programme>
 <programme start="20261223000000 +0000" stop="20261223000200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261223000000 +0000" stop="20261223000200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261223000200 +0000" stop="20261223003000 +0000" channel="DW.de@English"><title lang="en">The Day: News In Review</title></programme>
@@ -4421,14 +4421,14 @@
 <programme start="20261223020000 +0000" stop="20261223020200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261223020200 +0000" stop="20261223023000 +0000" channel="DW.de@English"><title lang="en">The Day: News In Review</title></programme>
 <programme start="20261223020200 +0000" stop="20261223023000 +0000" channel="DW.de@English"><title lang="id">The Day: News In Review</title></programme>
-<programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="DW.de@English"><title lang="en">Global Us: What Connects Us All</title></programme>
-<programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="DW.de@English"><title lang="id">Global Us: What Connects Us All</title></programme>
+<programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="DW.de@English"><title lang="en">Global Us: A Glacier Expedition</title></programme>
+<programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="DW.de@English"><title lang="id">Global Us: A Glacier Expedition</title></programme>
 <programme start="20261223030000 +0000" stop="20261223030200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261223030000 +0000" stop="20261223030200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261223030200 +0000" stop="20261223031500 +0000" channel="DW.de@English"><title lang="en">DW News Focus</title></programme>
 <programme start="20261223030200 +0000" stop="20261223031500 +0000" channel="DW.de@English"><title lang="id">DW News Focus</title></programme>
-<programme start="20261223031500 +0000" stop="20261223033000 +0000" channel="DW.de@English"><title lang="en">Best Of DW-Online Content</title></programme>
-<programme start="20261223031500 +0000" stop="20261223033000 +0000" channel="DW.de@English"><title lang="id">Best Of DW-Online Content</title></programme>
+<programme start="20261223031500 +0000" stop="20261223033000 +0000" channel="DW.de@English"><title lang="en">History: Int&apos;l Criminal Court</title></programme>
+<programme start="20261223031500 +0000" stop="20261223033000 +0000" channel="DW.de@English"><title lang="id">History: Int&apos;l Criminal Court</title></programme>
 <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="DW.de@English"><title lang="en">Eco Africa: The Environment</title></programme>
 <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="DW.de@English"><title lang="id">Eco Africa: The Environment</title></programme>
 <programme start="20261223040000 +0000" stop="20261223040200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
@@ -4447,18 +4447,18 @@
 <programme start="20261223060000 +0000" stop="20261223060200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261223060200 +0000" stop="20261223061500 +0000" channel="DW.de@English"><title lang="en">DW News Focus</title></programme>
 <programme start="20261223060200 +0000" stop="20261223061500 +0000" channel="DW.de@English"><title lang="id">DW News Focus</title></programme>
-<programme start="20261223061500 +0000" stop="20261223063000 +0000" channel="DW.de@English"><title lang="en">Best Of DW-Online Content</title></programme>
-<programme start="20261223061500 +0000" stop="20261223063000 +0000" channel="DW.de@English"><title lang="id">Best Of DW-Online Content</title></programme>
-<programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="DW.de@English"><title lang="en">Global Us: What Connects Us All</title></programme>
-<programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="DW.de@English"><title lang="id">Global Us: What Connects Us All</title></programme>
+<programme start="20261223061500 +0000" stop="20261223063000 +0000" channel="DW.de@English"><title lang="en">History: Int&apos;l Criminal Court</title></programme>
+<programme start="20261223061500 +0000" stop="20261223063000 +0000" channel="DW.de@English"><title lang="id">History: Int&apos;l Criminal Court</title></programme>
+<programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="DW.de@English"><title lang="en">Tough Call: Helsing Explained</title></programme>
+<programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="DW.de@English"><title lang="id">Tough Call: Helsing Explained</title></programme>
 <programme start="20261223070000 +0000" stop="20261223070200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261223070000 +0000" stop="20261223070200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261223070200 +0000" stop="20261223071500 +0000" channel="DW.de@English"><title lang="en">Shift: Beyond Likes</title></programme>
 <programme start="20261223070200 +0000" stop="20261223071500 +0000" channel="DW.de@English"><title lang="id">Shift: Beyond Likes</title></programme>
-<programme start="20261223071500 +0000" stop="20261223073000 +0000" channel="DW.de@English"><title lang="en">Reporter: On Location</title></programme>
-<programme start="20261223071500 +0000" stop="20261223073000 +0000" channel="DW.de@English"><title lang="id">Reporter: On Location</title></programme>
-<programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="DW.de@English"><title lang="en">Close Up: The Current Affairs</title></programme>
-<programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="DW.de@English"><title lang="id">Close Up: The Current Affairs</title></programme>
+<programme start="20261223071500 +0000" stop="20261223073000 +0000" channel="DW.de@English"><title lang="en">Reporter: Village That Vanished</title></programme>
+<programme start="20261223071500 +0000" stop="20261223073000 +0000" channel="DW.de@English"><title lang="id">Reporter: Village That Vanished</title></programme>
+<programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="DW.de@English"><title lang="en">Close Up: Pioneering Pizzeria</title></programme>
+<programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="DW.de@English"><title lang="id">Close Up: Pioneering Pizzeria</title></programme>
 <programme start="20261223080000 +0000" stop="20261223080200 +0000" channel="DW.de@English"><title lang="en">DW News</title></programme>
 <programme start="20261223080000 +0000" stop="20261223080200 +0000" channel="DW.de@English"><title lang="id">DW News</title></programme>
 <programme start="20261221173000 +0000" stop="20261221181500 +0000" channel="Entertainment.id@SD"><title lang="en">Cinta Berkalang Noda</title></programme>
