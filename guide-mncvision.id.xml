@@ -487,20 +487,20 @@
 <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="AlJazeera.qa@English"><title lang="id">Inside Story</title></programme>
 <programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="AlJazeera.qa@English"><title lang="en">Witness: Balomania</title></programme>
 <programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="AlJazeera.qa@English"><title lang="id">Witness: Balomania</title></programme>
-<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour: The World Now</title></programme>
-<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour: The World Now</title></programme>
+<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour</title></programme>
+<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour</title></programme>
 <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="AlJazeera.qa@English"><title lang="en">News (L)</title></programme>
 <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="AlJazeera.qa@English"><title lang="id">News (L)</title></programme>
 <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="AlJazeera.qa@English"><title lang="en">The Listening Post</title></programme>
 <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="AlJazeera.qa@English"><title lang="id">The Listening Post</title></programme>
-<programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour: The Wider Story</title></programme>
-<programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour: The Wider Story</title></programme>
+<programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour</title></programme>
+<programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour</title></programme>
 <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="AlJazeera.qa@English"><title lang="en">News (L)</title></programme>
 <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="AlJazeera.qa@English"><title lang="id">News (L)</title></programme>
 <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="AlJazeera.qa@English"><title lang="en">The Bottom Line</title></programme>
 <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="AlJazeera.qa@English"><title lang="id">The Bottom Line</title></programme>
-<programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="AlJazeera.qa@English"><title lang="en">News: Lives In Focus</title></programme>
-<programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="AlJazeera.qa@English"><title lang="id">News: Lives In Focus</title></programme>
+<programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="AlJazeera.qa@English"><title lang="en">News (L)</title></programme>
+<programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="AlJazeera.qa@English"><title lang="id">News (L)</title></programme>
 <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="AlJazeera.qa@English"><title lang="en">Inside Story</title></programme>
 <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="AlJazeera.qa@English"><title lang="id">Inside Story</title></programme>
 <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour</title></programme>
@@ -831,10 +831,8 @@
 <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
 <programme start="20261229070000 +0000" stop="20261229083000 +0000" channel="ANTV.id@SD"><title lang="en">Jhanak</title></programme>
 <programme start="20261229070000 +0000" stop="20261229083000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
-<programme start="20261229083000 +0000" stop="20261229101500 +0000" channel="ANTV.id@SD"><title lang="en">Sayali</title></programme>
-<programme start="20261229083000 +0000" stop="20261229101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
-<programme start="20261229101500 +0000" stop="20261229121500 +0000" channel="ANTV.id@SD"><title lang="en">Pendekar Jagad Kelana</title></programme>
-<programme start="20261229101500 +0000" stop="20261229121500 +0000" channel="ANTV.id@SD"><title lang="id">Pendekar Jagad Kelana</title></programme>
+<programme start="20261229083000 +0000" stop="20261229121500 +0000" channel="ANTV.id@SD"><title lang="en">Koi Mil Gaya</title></programme>
+<programme start="20261229083000 +0000" stop="20261229121500 +0000" channel="ANTV.id@SD"><title lang="id">Koi Mil Gaya</title></programme>
 <programme start="20261229121500 +0000" stop="20261229131500 +0000" channel="ANTV.id@SD"><title lang="en">Pursuit Of Jade</title></programme>
 <programme start="20261229121500 +0000" stop="20261229131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit Of Jade</title></programme>
 <programme start="20261229131500 +0000" stop="20261229150000 +0000" channel="ANTV.id@SD"><title lang="en">The Doll 3</title></programme>
@@ -853,16 +851,14 @@
 <programme start="20261229213000 +0000" stop="20261229230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati Ke Hati Bersama Mamah...</title></programme>
 <programme start="20261229230000 +0000" stop="20261230023000 +0000" channel="ANTV.id@SD"><title lang="en">Radha Mohan</title></programme>
 <programme start="20261229230000 +0000" stop="20261230023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261230023000 +0000" stop="20261230060000 +0000" channel="ANTV.id@SD"><title lang="en">Mega Bollywood</title></programme>
-<programme start="20261230023000 +0000" stop="20261230060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261230023000 +0000" stop="20261230060000 +0000" channel="ANTV.id@SD"><title lang="en">Mannat</title></programme>
+<programme start="20261230023000 +0000" stop="20261230060000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
 <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="ANTV.id@SD"><title lang="en">Mannat</title></programme>
 <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
 <programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="ANTV.id@SD"><title lang="en">Jhanak</title></programme>
 <programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
-<programme start="20261230083000 +0000" stop="20261230101500 +0000" channel="ANTV.id@SD"><title lang="en">Sayali</title></programme>
-<programme start="20261230083000 +0000" stop="20261230101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
-<programme start="20261230101500 +0000" stop="20261230121500 +0000" channel="ANTV.id@SD"><title lang="en">Malin Kundang</title></programme>
-<programme start="20261230101500 +0000" stop="20261230121500 +0000" channel="ANTV.id@SD"><title lang="id">Malin Kundang</title></programme>
+<programme start="20261230083000 +0000" stop="20261230121500 +0000" channel="ANTV.id@SD"><title lang="en">Chori Chori Chupke Chupke</title></programme>
+<programme start="20261230083000 +0000" stop="20261230121500 +0000" channel="ANTV.id@SD"><title lang="id">Chori Chori Chupke Chupke</title></programme>
 <programme start="20261230121500 +0000" stop="20261230131500 +0000" channel="ANTV.id@SD"><title lang="en">Pursuit Of Jade</title></programme>
 <programme start="20261230121500 +0000" stop="20261230131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit Of Jade</title></programme>
 <programme start="20261230131500 +0000" stop="20261230150000 +0000" channel="ANTV.id@SD"><title lang="en">The Sacred Riana</title></programme>
