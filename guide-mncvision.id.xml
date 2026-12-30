@@ -2907,8 +2907,10 @@
 <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="CGTNDocumentary.cn@SD"><title lang="id">In The Footsteps Of..., Ep 4</title><episode-num system="xmltv_ns">0.3.0/1</episode-num><episode-num system="onscreen">S01E04</episode-num></programme>
 <programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="CGTNDocumentary.cn@SD"><title lang="en">Sunrise Over The Plateau, Ep 2</title><episode-num system="xmltv_ns">0.1.0/1</episode-num><episode-num system="onscreen">S01E02</episode-num></programme>
 <programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="CGTNDocumentary.cn@SD"><title lang="id">Sunrise Over The Plateau, Ep 2</title><episode-num system="xmltv_ns">0.1.0/1</episode-num><episode-num system="onscreen">S01E02</episode-num></programme>
-<programme start="20261231153000 +0000" stop="20261231170000 +0000" channel="CGTNDocumentary.cn@SD"><title lang="en">Under Pressure, Ep 4</title><episode-num system="xmltv_ns">0.3.0/1</episode-num><episode-num system="onscreen">S01E04</episode-num></programme>
-<programme start="20261231153000 +0000" stop="20261231170000 +0000" channel="CGTNDocumentary.cn@SD"><title lang="id">Under Pressure, Ep 4</title><episode-num system="xmltv_ns">0.3.0/1</episode-num><episode-num system="onscreen">S01E04</episode-num></programme>
+<programme start="20261231153000 +0000" stop="20261231160000 +0000" channel="CGTNDocumentary.cn@SD"><title lang="en">Under Pressure, Ep 4</title><episode-num system="xmltv_ns">0.3.0/1</episode-num><episode-num system="onscreen">S01E04</episode-num></programme>
+<programme start="20261231153000 +0000" stop="20261231160000 +0000" channel="CGTNDocumentary.cn@SD"><title lang="id">Under Pressure, Ep 4</title><episode-num system="xmltv_ns">0.3.0/1</episode-num><episode-num system="onscreen">S01E04</episode-num></programme>
+<programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="CGTNDocumentary.cn@SD"><title lang="en">The Sun Within</title></programme>
+<programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="CGTNDocumentary.cn@SD"><title lang="id">The Sun Within</title></programme>
 <programme start="20261229174700 +0000" stop="20261229175200 +0000" channel="Cinemachi.uk@HD"><title lang="en">24 Hours With Megan Thee...</title></programme>
 <programme start="20261229174700 +0000" stop="20261229175200 +0000" channel="Cinemachi.uk@HD"><title lang="id">24 Hours With Megan Thee...</title></programme>
 <programme start="20261229175200 +0000" stop="20261229175600 +0000" channel="Cinemachi.uk@HD"><title lang="en">4 Celebrities: Serial Cheaters</title></programme>
@@ -7845,8 +7847,8 @@
 <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="MusicTV.id@SD"><title lang="id">Charming Spc. New Year</title></programme>
 <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="MusicTV.id@SD"><title lang="en">Made In India Spc. New Year</title></programme>
 <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="MusicTV.id@SD"><title lang="id">Made In India Spc. New Year</title></programme>
-<programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="MusicTV.id@SD"><title lang="en">Mega Konser: Dewa</title></programme>
-<programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="MusicTV.id@SD"><title lang="id">Mega Konser: Dewa</title></programme>
+<programme start="20261231160000 +0000" stop="20261231173000 +0000" channel="MusicTV.id@SD"><title lang="en">Mega Konser: Dewa</title></programme>
+<programme start="20261231160000 +0000" stop="20261231173000 +0000" channel="MusicTV.id@SD"><title lang="id">Mega Konser: Dewa</title></programme>
 <programme start="20261229173000 +0000" stop="20261229190000 +0000" channel="MuslimTV.id@SD"><title lang="en">Live Dari Mekkah</title></programme>
 <programme start="20261229173000 +0000" stop="20261229190000 +0000" channel="MuslimTV.id@SD"><title lang="id">Live Dari Mekkah</title></programme>
 <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="MuslimTV.id@SD"><title lang="en">Lentera Hati</title></programme>
@@ -9969,8 +9971,6 @@
 <programme start="20261229192000 +0000" stop="20261229210000 +0000" channel="Thrill.hk@SD"><title lang="id">Mid-Night Two</title></programme>
 <programme start="20261229210000 +0000" stop="20261229223500 +0000" channel="Thrill.hk@SD"><title lang="en">The Ghost Writer</title></programme>
 <programme start="20261229210000 +0000" stop="20261229223500 +0000" channel="Thrill.hk@SD"><title lang="id">The Ghost Writer</title></programme>
-<programme start="20261229223500 +0000" stop="20261230001000 +0000" channel="Thrill.hk@SD"><title lang="en">Waning Moon</title></programme>
-<programme start="20261229223500 +0000" stop="20261230001000 +0000" channel="Thrill.hk@SD"><title lang="id">Waning Moon</title></programme>
 <programme start="20261230001000 +0000" stop="20261230014500 +0000" channel="Thrill.hk@SD"><title lang="en">Jealousy</title></programme>
 <programme start="20261230001000 +0000" stop="20261230014500 +0000" channel="Thrill.hk@SD"><title lang="id">Jealousy</title></programme>
 <programme start="20261230014500 +0000" stop="20261230032000 +0000" channel="Thrill.hk@SD"><title lang="en">The Ice Cream Truck</title></programme>
@@ -9979,8 +9979,6 @@
 <programme start="20261230032000 +0000" stop="20261230050000 +0000" channel="Thrill.hk@SD"><title lang="id">Mid-Night Two</title></programme>
 <programme start="20261230050000 +0000" stop="20261230063500 +0000" channel="Thrill.hk@SD"><title lang="en">The Ghost Writer</title></programme>
 <programme start="20261230050000 +0000" stop="20261230063500 +0000" channel="Thrill.hk@SD"><title lang="id">The Ghost Writer</title></programme>
-<programme start="20261230063500 +0000" stop="20261230081000 +0000" channel="Thrill.hk@SD"><title lang="en">Waning Moon</title></programme>
-<programme start="20261230063500 +0000" stop="20261230081000 +0000" channel="Thrill.hk@SD"><title lang="id">Waning Moon</title></programme>
 <programme start="20261230081000 +0000" stop="20261230094500 +0000" channel="Thrill.hk@SD"><title lang="en">Jealousy</title></programme>
 <programme start="20261230081000 +0000" stop="20261230094500 +0000" channel="Thrill.hk@SD"><title lang="id">Jealousy</title></programme>
 <programme start="20261230094500 +0000" stop="20261230112000 +0000" channel="Thrill.hk@SD"><title lang="en">The Ice Cream Truck</title></programme>
