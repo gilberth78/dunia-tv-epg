@@ -499,20 +499,20 @@
 <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="AlJazeera.qa@English"><title lang="id">Inside Story</title></programme>
 <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="AlJazeera.qa@English"><title lang="en">Witness: Golden Land</title></programme>
 <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="AlJazeera.qa@English"><title lang="id">Witness: Golden Land</title></programme>
-<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour: The World Now</title></programme>
-<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour: The World Now</title></programme>
+<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour</title></programme>
+<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour</title></programme>
 <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="AlJazeera.qa@English"><title lang="en">News (L)</title></programme>
 <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="AlJazeera.qa@English"><title lang="id">News (L)</title></programme>
 <programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="AlJazeera.qa@English"><title lang="en">Al Jazeera Explains</title></programme>
 <programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="AlJazeera.qa@English"><title lang="id">Al Jazeera Explains</title></programme>
-<programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour: The Wider Story</title></programme>
-<programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour: The Wider Story</title></programme>
+<programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour</title></programme>
+<programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="AlJazeera.qa@English"><title lang="id">NewsHour</title></programme>
 <programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="AlJazeera.qa@English"><title lang="en">News (L)</title></programme>
 <programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="AlJazeera.qa@English"><title lang="id">News (L)</title></programme>
 <programme start="20261231163000 +0000" stop="20261231170000 +0000" channel="AlJazeera.qa@English"><title lang="en">Witness: Chernobyl</title></programme>
 <programme start="20261231163000 +0000" stop="20261231170000 +0000" channel="AlJazeera.qa@English"><title lang="id">Witness: Chernobyl</title></programme>
-<programme start="20261231170000 +0000" stop="20261231173000 +0000" channel="AlJazeera.qa@English"><title lang="en">News: Lives In Focus</title></programme>
-<programme start="20261231170000 +0000" stop="20261231173000 +0000" channel="AlJazeera.qa@English"><title lang="id">News: Lives In Focus</title></programme>
+<programme start="20261231170000 +0000" stop="20261231173000 +0000" channel="AlJazeera.qa@English"><title lang="en">News (L)</title></programme>
+<programme start="20261231170000 +0000" stop="20261231173000 +0000" channel="AlJazeera.qa@English"><title lang="id">News (L)</title></programme>
 <programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="AlJazeera.qa@English"><title lang="en">Inside Story</title></programme>
 <programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="AlJazeera.qa@English"><title lang="id">Inside Story</title></programme>
 <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="AlJazeera.qa@English"><title lang="en">NewsHour</title></programme>
@@ -835,28 +835,32 @@
 <programme start="20261230203000 +0000" stop="20261230213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
 <programme start="20261230213000 +0000" stop="20261230230000 +0000" channel="ANTV.id@SD"><title lang="en">Hati Ke Hati Bersama Mamah...</title></programme>
 <programme start="20261230213000 +0000" stop="20261230230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati Ke Hati Bersama Mamah...</title></programme>
-<programme start="20261230230000 +0000" stop="20261231003000 +0000" channel="ANTV.id@SD"><title lang="en">Radha Mohan</title></programme>
-<programme start="20261230230000 +0000" stop="20261231003000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261231003000 +0000" stop="20261231033000 +0000" channel="ANTV.id@SD"><title lang="en">Yeh Jawaani Hai Deewani</title></programme>
-<programme start="20261231003000 +0000" stop="20261231033000 +0000" channel="ANTV.id@SD"><title lang="id">Yeh Jawaani Hai Deewani</title></programme>
-<programme start="20261231033000 +0000" stop="20261231070000 +0000" channel="ANTV.id@SD"><title lang="en">Don 2</title></programme>
-<programme start="20261231033000 +0000" stop="20261231070000 +0000" channel="ANTV.id@SD"><title lang="id">Don 2</title></programme>
-<programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="ANTV.id@SD"><title lang="en">Johnny English</title></programme>
-<programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="ANTV.id@SD"><title lang="id">Johnny English</title></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="ANTV.id@SD"><title lang="en">Radha Mohan</title></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
+<programme start="20261231000000 +0000" stop="20261231013000 +0000" channel="ANTV.id@SD"><title lang="en">Senggol-Senggolan</title></programme>
+<programme start="20261231000000 +0000" stop="20261231013000 +0000" channel="ANTV.id@SD"><title lang="id">Senggol-Senggolan</title></programme>
+<programme start="20261231013000 +0000" stop="20261231043000 +0000" channel="ANTV.id@SD"><title lang="en">Bang Bang</title></programme>
+<programme start="20261231013000 +0000" stop="20261231043000 +0000" channel="ANTV.id@SD"><title lang="id">Bang Bang</title></programme>
+<programme start="20261231043000 +0000" stop="20261231073000 +0000" channel="ANTV.id@SD"><title lang="en">Don 2</title></programme>
+<programme start="20261231043000 +0000" stop="20261231073000 +0000" channel="ANTV.id@SD"><title lang="id">Don 2</title></programme>
+<programme start="20261231073000 +0000" stop="20261231090000 +0000" channel="ANTV.id@SD"><title lang="en">Johnny English</title></programme>
+<programme start="20261231073000 +0000" stop="20261231090000 +0000" channel="ANTV.id@SD"><title lang="id">Johnny English</title></programme>
 <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="ANTV.id@SD"><title lang="en">Sosok Ketiga</title></programme>
 <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="ANTV.id@SD"><title lang="id">Sosok Ketiga</title></programme>
-<programme start="20261231110000 +0000" stop="20261231131500 +0000" channel="ANTV.id@SD"><title lang="en">Jalan Pulang</title></programme>
-<programme start="20261231110000 +0000" stop="20261231131500 +0000" channel="ANTV.id@SD"><title lang="id">Jalan Pulang</title></programme>
-<programme start="20261231131500 +0000" stop="20261231150000 +0000" channel="ANTV.id@SD"><title lang="en">Jailangkung</title></programme>
-<programme start="20261231131500 +0000" stop="20261231150000 +0000" channel="ANTV.id@SD"><title lang="id">Jailangkung</title></programme>
-<programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="ANTV.id@SD"><title lang="en">2012</title></programme>
-<programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="ANTV.id@SD"><title lang="id">2012</title></programme>
+<programme start="20261231110000 +0000" stop="20261231124500 +0000" channel="ANTV.id@SD"><title lang="en">Jalan Pulang</title></programme>
+<programme start="20261231110000 +0000" stop="20261231124500 +0000" channel="ANTV.id@SD"><title lang="id">Jalan Pulang</title></programme>
+<programme start="20261231124500 +0000" stop="20261231143000 +0000" channel="ANTV.id@SD"><title lang="en">Jailangkung</title></programme>
+<programme start="20261231124500 +0000" stop="20261231143000 +0000" channel="ANTV.id@SD"><title lang="id">Jailangkung</title></programme>
+<programme start="20261231143000 +0000" stop="20261231170000 +0000" channel="ANTV.id@SD"><title lang="en">2012</title></programme>
+<programme start="20261231143000 +0000" stop="20261231170000 +0000" channel="ANTV.id@SD"><title lang="id">2012</title></programme>
 <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="ANTV.id@SD"><title lang="en">Wiro Sableng: Pendekar Kapak...</title></programme>
 <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="ANTV.id@SD"><title lang="id">Wiro Sableng: Pendekar Kapak...</title></programme>
 <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="ANTV.id@SD"><title lang="en">Baaghi 2</title></programme>
 <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="ANTV.id@SD"><title lang="id">Baaghi 2</title></programme>
-<programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="ANTV.id@SD"><title lang="en">Bikin Mewek</title></programme>
-<programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20261231210000 +0000" stop="20261231223000 +0000" channel="ANTV.id@SD"><title lang="en">Bikin Mewek</title></programme>
+<programme start="20261231210000 +0000" stop="20261231223000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="ANTV.id@SD"><title lang="en">Mr. Bean</title></programme>
+<programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="ANTV.id@SD"><title lang="id">Mr. Bean</title></programme>
 <programme start="20261231230000 +0000" stop="20270101003000 +0000" channel="ANTV.id@SD"><title lang="en">Radha Mohan</title></programme>
 <programme start="20261231230000 +0000" stop="20270101003000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
 <programme start="20270101003000 +0000" stop="20270101033000 +0000" channel="ANTV.id@SD"><title lang="en">Cirkus</title></programme>
@@ -1017,7 +1021,7 @@
 <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="ArirangWorld.kr@SD"><title lang="id">Diplomat&apos;s Archive: Hidden...</title></programme>
 <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="ArirangWorld.kr@SD"><title lang="en">Arirang Special</title></programme>
 <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="ArirangWorld.kr@SD"><title lang="id">Arirang Special</title></programme>
-<programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="ArirangWorld.kr@SD"><title lang="en">Culture Crunch (L)</title></programme>
+<programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="ArirangWorld.kr@SD"><title lang="en">Culture Crunch</title></programme>
 <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="ArirangWorld.kr@SD"><title lang="id">Culture Crunch</title></programme>
 <programme start="20270101030000 +0000" stop="20270101031000 +0000" channel="ArirangWorld.kr@SD"><title lang="en">Arirang News</title></programme>
 <programme start="20270101030000 +0000" stop="20270101031000 +0000" channel="ArirangWorld.kr@SD"><title lang="id">Arirang News</title></programme>
@@ -1635,10 +1639,14 @@
 <programme start="20261231200000 +0000" stop="20261231215000 +0000" channel="beINSports1.qa@Indonesia"><title lang="id">UYL 2026/27: SCP Vs MUN</title></programme>
 <programme start="20261231215000 +0000" stop="20261231225000 +0000" channel="beINSports1.qa@Indonesia"><title lang="en">DTM Highlights 2026: Review</title></programme>
 <programme start="20261231215000 +0000" stop="20261231225000 +0000" channel="beINSports1.qa@Indonesia"><title lang="id">DTM Highlights 2026: Review</title></programme>
-<programme start="20261231225000 +0000" stop="20270101014500 +0000" channel="beINSports1.qa@Indonesia"><title lang="en">Asian Le Mans Cup 2026/27</title></programme>
-<programme start="20261231225000 +0000" stop="20270101014500 +0000" channel="beINSports1.qa@Indonesia"><title lang="id">Asian Le Mans Cup 2026/27</title></programme>
-<programme start="20270101014500 +0000" stop="20270101024000 +0000" channel="beINSports1.qa@Indonesia"><title lang="en">Goodwood Highlights 2026</title></programme>
-<programme start="20270101014500 +0000" stop="20270101024000 +0000" channel="beINSports1.qa@Indonesia"><title lang="id">Goodwood Highlights 2026</title></programme>
+<programme start="20261231225000 +0000" stop="20270101005000 +0000" channel="beINSports1.qa@Indonesia"><title lang="en">Asian Le Mans Cup 2026/27</title></programme>
+<programme start="20261231225000 +0000" stop="20270101005000 +0000" channel="beINSports1.qa@Indonesia"><title lang="id">Asian Le Mans Cup 2026/27</title></programme>
+<programme start="20270101005000 +0000" stop="20270101011000 +0000" channel="beINSports1.qa@Indonesia"><title lang="en">LaLiga Rookies 2026/27: Audero</title></programme>
+<programme start="20270101005000 +0000" stop="20270101011000 +0000" channel="beINSports1.qa@Indonesia"><title lang="id">LaLiga Rookies 2026/27: Audero</title></programme>
+<programme start="20270101011000 +0000" stop="20270101014000 +0000" channel="beINSports1.qa@Indonesia"><title lang="en">Fastzone 2026, Ep 38</title><episode-num system="xmltv_ns">0.37.0/1</episode-num><episode-num system="onscreen">S01E38</episode-num></programme>
+<programme start="20270101011000 +0000" stop="20270101014000 +0000" channel="beINSports1.qa@Indonesia"><title lang="id">Fastzone 2026, Ep 38</title><episode-num system="xmltv_ns">0.37.0/1</episode-num><episode-num system="onscreen">S01E38</episode-num></programme>
+<programme start="20270101014000 +0000" stop="20270101024000 +0000" channel="beINSports1.qa@Indonesia"><title lang="en">Goodwood Highlights 2026</title></programme>
+<programme start="20270101014000 +0000" stop="20270101024000 +0000" channel="beINSports1.qa@Indonesia"><title lang="id">Goodwood Highlights 2026</title></programme>
 <programme start="20270101024000 +0000" stop="20270101043000 +0000" channel="beINSports1.qa@Indonesia"><title lang="en">UYL 2026/27: PSG Vs ROM</title></programme>
 <programme start="20270101024000 +0000" stop="20270101043000 +0000" channel="beINSports1.qa@Indonesia"><title lang="id">UYL 2026/27: PSG Vs ROM</title></programme>
 <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="beINSports1.qa@Indonesia"><title lang="en">Mini Match LaLiga: MAL Vs BAR</title></programme>
@@ -7436,20 +7444,35 @@
 <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="MetroTV.id@SD"><title lang="en">Metro TV</title></programme>
 <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="MetroTV.id@SD"><title lang="id">Metro TV</title></programme>
 <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="MNCTV.id@SD"><title lang="en">Suparman Reborn</title></programme>
+<programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="MNCTV.id@SD"><title lang="id">Suparman Reborn</title></programme>
 <programme start="20261230190000 +0000" stop="20261230230000 +0000" channel="MNCTV.id@SD"><title lang="en">Suparman Reborn</title></programme>
+<programme start="20261230190000 +0000" stop="20261230230000 +0000" channel="MNCTV.id@SD"><title lang="id">Suparman Reborn</title></programme>
 <programme start="20261230230000 +0000" stop="20261230231500 +0000" channel="MNCTV.id@SD"><title lang="en">CoComelon</title></programme>
+<programme start="20261230230000 +0000" stop="20261230231500 +0000" channel="MNCTV.id@SD"><title lang="id">CoComelon</title></programme>
 <programme start="20261230231500 +0000" stop="20261230234500 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
+<programme start="20261230231500 +0000" stop="20261230234500 +0000" channel="MNCTV.id@SD"><title lang="id">Upin &amp; Ipin</title></programme>
 <programme start="20261230234500 +0000" stop="20261231004500 +0000" channel="MNCTV.id@SD"><title lang="en">Pada Zaman Dahulu</title></programme>
+<programme start="20261230234500 +0000" stop="20261231004500 +0000" channel="MNCTV.id@SD"><title lang="id">Pada Zaman Dahulu</title></programme>
 <programme start="20261231004500 +0000" stop="20261231033000 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
+<programme start="20261231004500 +0000" stop="20261231033000 +0000" channel="MNCTV.id@SD"><title lang="id">Upin &amp; Ipin</title></programme>
 <programme start="20261231033000 +0000" stop="20261231051500 +0000" channel="MNCTV.id@SD"><title lang="en">Kiko</title></programme>
+<programme start="20261231033000 +0000" stop="20261231051500 +0000" channel="MNCTV.id@SD"><title lang="id">Kiko</title></programme>
 <programme start="20261231051500 +0000" stop="20261231054500 +0000" channel="MNCTV.id@SD"><title lang="en">Lintas iNews Siang</title></programme>
+<programme start="20261231051500 +0000" stop="20261231054500 +0000" channel="MNCTV.id@SD"><title lang="id">Lintas iNews Siang</title></programme>
 <programme start="20261231054500 +0000" stop="20261231061500 +0000" channel="MNCTV.id@SD"><title lang="en">Seleb On News</title></programme>
+<programme start="20261231054500 +0000" stop="20261231061500 +0000" channel="MNCTV.id@SD"><title lang="id">Seleb On News</title></programme>
 <programme start="20261231061500 +0000" stop="20261231090000 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
+<programme start="20261231061500 +0000" stop="20261231090000 +0000" channel="MNCTV.id@SD"><title lang="id">Upin &amp; Ipin</title></programme>
 <programme start="20261231090000 +0000" stop="20261231103000 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
+<programme start="20261231090000 +0000" stop="20261231103000 +0000" channel="MNCTV.id@SD"><title lang="id">Upin &amp; Ipin</title></programme>
 <programme start="20261231103000 +0000" stop="20261231113000 +0000" channel="MNCTV.id@SD"><title lang="en">Entong</title></programme>
+<programme start="20261231103000 +0000" stop="20261231113000 +0000" channel="MNCTV.id@SD"><title lang="id">Entong</title></programme>
 <programme start="20261231113000 +0000" stop="20261231130000 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
+<programme start="20261231113000 +0000" stop="20261231130000 +0000" channel="MNCTV.id@SD"><title lang="id">Upin &amp; Ipin</title></programme>
 <programme start="20261231130000 +0000" stop="20261231160000 +0000" channel="MNCTV.id@SD"><title lang="en">DMD Panggung Rezeki</title></programme>
+<programme start="20261231130000 +0000" stop="20261231160000 +0000" channel="MNCTV.id@SD"><title lang="id">DMD Panggung Rezeki</title></programme>
 <programme start="20261231160000 +0000" stop="20261231190000 +0000" channel="MNCTV.id@SD"><title lang="en">Panggil Aku Suparman</title></programme>
+<programme start="20261231160000 +0000" stop="20261231190000 +0000" channel="MNCTV.id@SD"><title lang="id">Panggil Aku Suparman</title></programme>
 <programme start="20261231190000 +0000" stop="20261231230000 +0000" channel="MNCTV.id@SD"><title lang="en">Suparman Reborn</title></programme>
 <programme start="20261231190000 +0000" stop="20261231230000 +0000" channel="MNCTV.id@SD"><title lang="id">Suparman Reborn</title></programme>
 <programme start="20261231230000 +0000" stop="20261231231500 +0000" channel="MNCTV.id@SD"><title lang="en">CoComelon</title></programme>
@@ -7460,7 +7483,7 @@
 <programme start="20261231234500 +0000" stop="20270101004500 +0000" channel="MNCTV.id@SD"><title lang="id">Pada Zaman Dahulu</title></programme>
 <programme start="20270101004500 +0000" stop="20270101033000 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
 <programme start="20270101004500 +0000" stop="20270101033000 +0000" channel="MNCTV.id@SD"><title lang="id">Upin &amp; Ipin</title></programme>
-<programme start="20270101033000 +0000" stop="20270101051500 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
+<programme start="20270101033000 +0000" stop="20270101051500 +0000" channel="MNCTV.id@SD"><title lang="en">Kiko</title></programme>
 <programme start="20270101033000 +0000" stop="20270101051500 +0000" channel="MNCTV.id@SD"><title lang="id">Kiko</title></programme>
 <programme start="20270101051500 +0000" stop="20270101090000 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
 <programme start="20270101051500 +0000" stop="20270101090000 +0000" channel="MNCTV.id@SD"><title lang="id">Upin &amp; Ipin</title></programme>
@@ -7468,9 +7491,9 @@
 <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="MNCTV.id@SD"><title lang="id">Upin &amp; Ipin</title></programme>
 <programme start="20270101103000 +0000" stop="20270101113000 +0000" channel="MNCTV.id@SD"><title lang="en">Entong</title></programme>
 <programme start="20270101103000 +0000" stop="20270101113000 +0000" channel="MNCTV.id@SD"><title lang="id">Entong</title></programme>
-<programme start="20270101113000 +0000" stop="20270101130000 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
+<programme start="20270101113000 +0000" stop="20270101133000 +0000" channel="MNCTV.id@SD"><title lang="en">Upin &amp; Ipin</title></programme>
 <programme start="20270101113000 +0000" stop="20270101133000 +0000" channel="MNCTV.id@SD"><title lang="id">Upin &amp; Ipin</title></programme>
-<programme start="20270101130000 +0000" stop="20270101160000 +0000" channel="MNCTV.id@SD"><title lang="en">Liga DMD Panggung Rezeki 2</title></programme>
+<programme start="20270101133000 +0000" stop="20270101160000 +0000" channel="MNCTV.id@SD"><title lang="en">Liga DMD Panggung Rezeki 2</title></programme>
 <programme start="20270101133000 +0000" stop="20270101160000 +0000" channel="MNCTV.id@SD"><title lang="id">Liga DMD Panggung Rezeki 2</title></programme>
 <programme start="20270101160000 +0000" stop="20270101173000 +0000" channel="MNCTV.id@SD"><title lang="en">Harimau Putih...: Seta &amp; Aurel</title></programme>
 <programme start="20270101160000 +0000" stop="20270101173000 +0000" channel="MNCTV.id@SD"><title lang="id">Harimau Putih...: Seta &amp; Aurel</title></programme>
@@ -9676,7 +9699,7 @@
 <programme start="20261231133000 +0000" stop="20261231173000 +0000" channel="SPOTV2.id@SD"><title lang="id">Paddy Power World Darts C&apos;ship</title></programme>
 <programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="SPOTV2.id@SD"><title lang="en">SailGP: Racing On The Edge</title></programme>
 <programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="SPOTV2.id@SD"><title lang="id">SailGP: Racing On The Edge</title></programme>
-<programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="SPOTV2.id@SD"><title lang="en">Super Series Valencia Sailing</title></programme>
+<programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="SPOTV2.id@SD"><title lang="en">Super Series GP Sailing Show</title></programme>
 <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="SPOTV2.id@SD"><title lang="id">Super Series GP Sailing Show</title></programme>
 <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="SPOTV2.id@SD"><title lang="en">FIA GT World Cup: Macau</title></programme>
 <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="SPOTV2.id@SD"><title lang="id">FIA GT World Cup: Macau</title></programme>
@@ -9718,7 +9741,7 @@
 <programme start="20261231043000 +0000" stop="20261231063000 +0000" channel="SPOTV.id@SD"><title lang="id">A-League Men: BRI Vs PER</title></programme>
 <programme start="20261231063000 +0000" stop="20261231073000 +0000" channel="SPOTV.id@SD"><title lang="en">2026 U.S. Women&apos;s Open Film</title></programme>
 <programme start="20261231063000 +0000" stop="20261231073000 +0000" channel="SPOTV.id@SD"><title lang="id">2026 U.S. Women&apos;s Open Film</title></programme>
-<programme start="20261231073000 +0000" stop="20261231075500 +0000" channel="SPOTV.id@SD"><title lang="en">ALM Mini Match: BRI Vs PER</title></programme>
+<programme start="20261231073000 +0000" stop="20261231075500 +0000" channel="SPOTV.id@SD"><title lang="en">ALM Mini Match: SYD Vs MAC</title></programme>
 <programme start="20261231073000 +0000" stop="20261231075500 +0000" channel="SPOTV.id@SD"><title lang="id">ALM Mini Match: SYD Vs MAC</title></programme>
 <programme start="20261231075500 +0000" stop="20261231100000 +0000" channel="SPOTV.id@SD"><title lang="en">A-League Men: CCM Vs MCY (L)</title></programme>
 <programme start="20261231075500 +0000" stop="20261231100000 +0000" channel="SPOTV.id@SD"><title lang="id">A-League Men: CCM Vs MCY (L)</title></programme>
@@ -9726,7 +9749,7 @@
 <programme start="20261231100000 +0000" stop="20261231120000 +0000" channel="SPOTV.id@SD"><title lang="id">A-League Men: MVC Vs WEL</title></programme>
 <programme start="20261231120000 +0000" stop="20261231140000 +0000" channel="SPOTV.id@SD"><title lang="en">2026 Supercars Season HL</title></programme>
 <programme start="20261231120000 +0000" stop="20261231140000 +0000" channel="SPOTV.id@SD"><title lang="id">2026 Supercars Season HL</title></programme>
-<programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="SPOTV.id@SD"><title lang="en">Team Golf League S3</title></programme>
+<programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="SPOTV.id@SD"><title lang="en">A-League Men: BRI Vs PER</title></programme>
 <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="SPOTV.id@SD"><title lang="id">A-League Men: BRI Vs PER</title></programme>
 <programme start="20261231160000 +0000" stop="20261231165500 +0000" channel="SPOTV.id@SD"><title lang="en">2026 U.S. Women&apos;s Open Film</title></programme>
 <programme start="20261231160000 +0000" stop="20261231165500 +0000" channel="SPOTV.id@SD"><title lang="id">2026 U.S. Women&apos;s Open Film</title></programme>
@@ -9738,7 +9761,7 @@
 <programme start="20261231221500 +0000" stop="20270101013000 +0000" channel="SPOTV.id@SD"><title lang="id">2026 WTCS: Abu Dhabi</title></programme>
 <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="SPOTV.id@SD"><title lang="en">2026 U.S. Open Official Film</title></programme>
 <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="SPOTV.id@SD"><title lang="id">2026 U.S. Open Official Film</title></programme>
-<programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="SPOTV.id@SD"><title lang="en">2026/27 ALM Weekly Highlights</title></programme>
+<programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="SPOTV.id@SD"><title lang="en">ALM Mini Match: BRI Vs PER</title></programme>
 <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="SPOTV.id@SD"><title lang="id">ALM Mini Match: BRI Vs PER</title></programme>
 <programme start="20270101030000 +0000" stop="20270101035500 +0000" channel="SPOTV.id@SD"><title lang="en">2026 WSL Inside Pro Surfing</title></programme>
 <programme start="20270101030000 +0000" stop="20270101035500 +0000" channel="SPOTV.id@SD"><title lang="id">2026 WSL Inside Pro Surfing</title></programme>
