@@ -2081,10 +2081,8 @@
 <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="BTV.id@SD"><title lang="id">Jalan Dakwah</title></programme>
 <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="BTV.id@SD"><title lang="en">Ruang Tengah</title></programme>
 <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="BTV.id@SD"><title lang="id">Ruang Tengah</title></programme>
-<programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="BTV.id@SD"><title lang="en">Berita Satu Utama</title></programme>
-<programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="BTV.id@SD"><title lang="id">Berita Satu Utama</title></programme>
-<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="BTV.id@SD"><title lang="en">Berita Satu Malam</title></programme>
-<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="BTV.id@SD"><title lang="id">Berita Satu Malam</title></programme>
+<programme start="20261231090000 +0000" stop="20261231120000 +0000" channel="BTV.id@SD"><title lang="en">Breaking News</title></programme>
+<programme start="20261231090000 +0000" stop="20261231120000 +0000" channel="BTV.id@SD"><title lang="id">Breaking News</title></programme>
 <programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="BTV.id@SD"><title lang="en">Jendela Dunia</title></programme>
 <programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="BTV.id@SD"><title lang="id">Jendela Dunia</title></programme>
 <programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="BTV.id@SD"><title lang="en">30 Minutes With Kemeterian...</title></programme>
@@ -2105,10 +2103,8 @@
 <programme start="20261231190000 +0000" stop="20261231193000 +0000" channel="BTV.id@SD"><title lang="id">Saksi Mata</title></programme>
 <programme start="20261231193000 +0000" stop="20261231200000 +0000" channel="BTV.id@SD"><title lang="en">Indonesia Update: Ekspos</title></programme>
 <programme start="20261231193000 +0000" stop="20261231200000 +0000" channel="BTV.id@SD"><title lang="id">Indonesia Update: Ekspos</title></programme>
-<programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="BTV.id@SD"><title lang="en">Berita Satu Malam</title></programme>
-<programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="BTV.id@SD"><title lang="id">Berita Satu Malam</title></programme>
-<programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="BTV.id@SD"><title lang="en">Berita Satu Utama</title></programme>
-<programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="BTV.id@SD"><title lang="id">Berita Satu Utama</title></programme>
+<programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="BTV.id@SD"><title lang="en">Breaking News</title></programme>
+<programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="BTV.id@SD"><title lang="id">Breaking News</title></programme>
 <programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="BTV.id@SD"><title lang="en">Berita Satu Pagi</title></programme>
 <programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="BTV.id@SD"><title lang="id">Berita Satu Pagi</title></programme>
 <programme start="20261231230000 +0000" stop="20261231230300 +0000" channel="BTV.id@SD"><title lang="en">Indonesia Raya</title></programme>
